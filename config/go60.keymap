@@ -124,23 +124,23 @@
         compatible = "zmk,keymap";
         layer_Base {
             bindings = <
-            &kp EQUAL  &kp N1     &kp N2   &kp N3    &kp N4  &kp N5                                                      &kp N6    &kp N7     &kp N8    &kp N9    &kp N0           &kp MINUS
-              &kp TAB   &kp Q      &kp W    &kp E     &kp R   &kp T                                                       &kp Y     &kp U      &kp I     &kp O     &kp P            &kp BSLH
-              &kp ESC   &kp A      &kp S    &kp D     &kp F   &kp G                                                       &kp H     &kp J      &kp K     &kp L  &kp SEMI             &kp SQT
- &magic LAYER_Magic 0   &kp Z      &kp X    &kp C     &kp V   &kp B                                                       &kp N     &kp M  &kp COMMA   &kp DOT  &kp FSLH          &keypad_td
-                               &kp GRAVE  &kp DEL  &kp BSPC                                                                      &kp LGUI   &kp LBKT  &kp RBKT
-                                                     &symbol_nav_td  &kp LSHFT  &kp LCTRL     &kp LALT  &kp SPACE  &mt RALT RET
+            &kp EQUAL  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5                                              &kp N6  &kp N7  &kp N8  &kp N9  &kp N0  &kp MINUS
+              &kp ESC  &kp Q   &kp W   &kp E   &kp R   &kp T                                               &kp Y   &kp U   &kp I   &kp O   &kp P   &kp BSLH
+              &kp TAB  &kp A   &kp S   &kp D   &kp F   &kp G                                               &kp H   &kp J   &kp K   &kp L   &kp SEMI  &kp SQT
+ &magic LAYER_Magic 0  &kp Z   &kp X   &kp C   &kp V   &kp B                                               &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp LGUI
+                                &kp GRAVE  &kp DEL  &symbol_nav_td                         &keypad_td  &kp LBKT  &kp RBKT
+                                          &kp SPACE  &kp LSHFT  &kp LCTRL  &kp LALT  &kp BSPC  &mt RALT RET
             >;
         };
 
         layer_Keypad {
             bindings = <
                 &none     &kp F1     &kp F2     &kp F3     &kp F4         &kp F5                                                 &kp F6     &kp F7      &kp F8        &kp F9          &kp F10        &kp F11
-               &trans      &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                              &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH        &kp F12
-               &trans  &kp LC(Y)   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                              &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY     &kp KP_NUM
- &magic LAYER_Magic 0  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LS(LC(V))                                              &kp KP_N1  &kp KP_N2   &kp KP_N3  &kp KP_ENTER        &kp EQUAL &to LAYER_Base
-                                      &none     &trans     &trans                                                                        &kp KP_N0  &kp KP_DOT      &kp BSPC
-                                                             &mo LAYER_SymbolNav  &trans  &trans              &trans  &trans  &kp KP_N0
+               &trans      &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                              &kp KP_MINUS  &kp KP_N7  &kp KP_N8   &kp KP_N9     &kp KP_SLASH        &kp F12
+               &trans  &kp LC(Y)   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                              &kp KP_PLUS   &kp KP_N4  &kp KP_N5   &kp KP_N6  &kp KP_MULTIPLY     &kp KP_NUM
+ &magic LAYER_Magic 0  &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LS(LC(V))                                              &kp KP_ENTER  &kp KP_N1  &kp KP_N2   &kp KP_N3        &kp EQUAL &trans
+                                      &none     &trans     &mo LAYER_SymbolNav                                                            &to LAYER_Base  &kp KP_N0      &kp KP_DOT
+                                                             &trans  &trans  &trans              &trans  &trans  &trans
             >;
         };
 
@@ -149,9 +149,9 @@
               &kp INS    &kp F1     &kp F2    &kp F3     &kp F4     &kp F5                                       &kp F6    &kp F7           &kp F8       &kp F9          &kp F10    &kp F11
              &kp SLCK  &kp EXCL   &kp HOME    &kp UP    &kp END  &kp PG_UP                                     &kp LPAR  &kp RPAR           &kp UP    &kp PRCNT        &kp K_APP    &kp F12
              &kp CAPS    &kp AT   &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_DN                                     &kp DLLR  &kp LEFT         &kp DOWN    &kp RIGHT  &kp PAUSE_BREAK  &kp PSCRN
- &magic LAYER_Magic 0  &kp HASH   &kp LBKT  &kp RBKT   &kp LBRC   &kp RBRC                                     &kp AMPS  &kp STAR        &kp UNDER     &kp PLUS        &kp LSHFT  &kp LCTRL
-                                 &kp CARET    &trans     &trans                                                            &trans  &kp LC(LS(TAB))  &kp LC(TAB)
-                                                            &to LAYER_Base  &trans  &trans       &trans  &trans  &trans
+ &magic LAYER_Magic 0  &kp HASH   &kp LBKT  &kp RBKT   &kp LBRC   &kp RBRC                                     &kp AMPS  &kp STAR        &kp UNDER     &kp PLUS        &kp LSHFT  &trans
+                                 &kp CARET    &trans     &to LAYER_Base                                                  &trans  &kp LC(LS(TAB))  &kp LC(TAB)
+                                                            &trans  &trans  &trans       &trans  &trans  &trans
             >;
         };
 
